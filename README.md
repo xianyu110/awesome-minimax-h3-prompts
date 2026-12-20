@@ -19,124 +19,504 @@ alongside the clip it produced, with creator credit and a link to the original p
 <!-- SYNC:START -->
 ## 自动同步案例库（Awesome MiniMax H3 — merged upstream cases）
 
-> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。
+> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。图片为原帖/官方外链，提示词点开即可复制。
 
 **当前合计 840 条案例**（2026-12-20 13:21 (UTC+8) 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
 
-### 📚 案例速览（打开即看）
-
-### AI Narrative（3）
-
-- Ancient Martial Arts Suspense In Snowy Bamboo Forest — MiniMax · 来源 `atlascloud`
-- Domestic Dispute Short Drama — MiniMax · 来源 `atlascloud`
-- Vampire Romance Short Drama Teaser — MiniMax · 来源 `atlascloud`
-
-### Animation & Stylized（6）
-
-- Claymation Fox's Heroic Leap — MiniMax · 来源 `atlascloud`
-- Fateful Xianxia Character Sequence — MiniMax · 来源 `atlascloud`
-- Otome Game Male Lead PV — MiniMax · 来源 `atlascloud`
-- First-Person FPS Gameplay Simulation — MiniMax · 来源 `atlascloud`
-- Otome Visual Novel Interface Transition — MiniMax · 来源 `atlascloud`
-- Ambiguous Date Scene In Red And Black — MiniMax · 来源 `atlascloud`
-
-### Audio & Dialogue Editing（1）
-
-- Dialogue And Voice Tone Modification — MiniMax · 来源 `atlascloud`
+### 🖼️ 图文案例速览（打开即看）
 
 ### Baseline（271）
 
-- [1. Desert Buggy Combat Chase](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsboq2ab000904kzun2m0c72) — 来源 `local`
-- [2. Radio operator evacuation bridge](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsbopu4c000004kz93pxu3x6) — 来源 `local`
-- [3. Sci-fi explorer approaches dark gateway mystery](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsboqcdg000m04kzf0k1l4oa) — 来源 `local`
-- [4. Storm-Lit Pirate Galleon Battle](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsbor4cq001p04kz8ghc6eah) — 来源 `local`
-- [6. 1998 Seoul Hi8 Home Video](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsakc7l5000104jw52pg0x2c) — 来源 `local`
-- [7. Live Concert Documentary Film](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsb1gbwu000g0akm8lbdc0cz) — 来源 `local`
-- [8. Blue-Haired Hero and Spirit Fox Escape](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsbopwe0000304kz29g713tb) — 来源 `local`
-- [9. Camcorder Tent Cat Encounter](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsb47x3n000604l137t81j5m) — 来源 `local`
+**[ 1. Desert Buggy Combat Chase ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsboq2ab000904kzun2m0c72)** · 来源 `local`
 
-### Brand Film & Cinematic（5）
+<img src="https://pbs.twimg.com/amplify_video_thumb/2083039329493135360/img/G2Jr6XxTw8dP-SZ3.jpg" width="240" alt="1. Desert Buggy Combat Chase" />
 
-- Telescope Peek At MiniMax Fashion — MiniMax · 来源 `atlascloud`
-- Epic Sci-Fi Trailer Transitions — MiniMax · 来源 `atlascloud`
-- Cinematic Portal To The Stars — MiniMax · 来源 `atlascloud`
-- Desert Fashion Campaign With Retro Car — MiniMax · 来源 `atlascloud`
-- Night Fire Fashion Short With VHS Glitches — MiniMax · 来源 `atlascloud`
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
 
-### Character & Object Editing（2）
+```text
+Create a 15-second, 16:9 photoreal cinematic action sequence with native stereo audio. Treat the five images as coordinated multimodal references for identity, vehicle design, environment, performance, action, cinematography, and sound.
 
-- Add A Teammate In Uniform — MiniMax · 来源 `atlascloud`
-- Swap Child For Dog And Change Jacket — MiniMax · 来源 `atlascloud`
+Use Image 1 as the strict facial-identity reference for the female racer. Preserve her exact face, dark tied-back hair, amber goggles, dusty skin, black tactical suit, shoulder armor, gloves, and focused expression.
 
-### Character/Motion/Camera Reference（3）
+Use Image 2 as the strict reference for her full costume, body proportions, armored black dune buggy, tire scale, exposed suspension, cyan headlights, roll cage, desert lighting, and industrial-outpost background.
 
-- Playful Kitchen Foam Fight — MiniMax · 来源 `atlascloud`
-- Character, Action, And Shot Reference — MiniMax · 来源 `atlascloud`
-- Capybara Suit Pyramid Sequence — MiniMax · 来源 `atlascloud`
+Use Image 3 as the action reference for the pursuing drones, vehicle speed, dust trails, fire, debris, chase intensity, and camera proximity.
 
-### Digital & Game Creative（5）
+Use Image 4 as the location reference for Outpost 07, including its rusted towers, pipelines, bridges, rocky terrain, distant mountains, warm sunset atmosphere, and industrial scale.
 
-- Cyberpunk Character UI Customization — MiniMax · 来源 `atlascloud`
-- Dynamic Product Landing Page Scrolling — MiniMax · 来源 `atlascloud`
-- Website UI Simulation With Car Light — MiniMax · 来源 `atlascloud`
-- 2D Hand-Drawn Dog Reaction Game — MiniMax · 来源 `atlascloud`
-- Digital Pet Compendium Interface Animation — MiniMax · 来源 `atlascloud`
+Use Image 5 as the cockpit and performance reference. Preserve the same steering wheel, open roll cage, goggles, gloves, facial identity, driving posture, and vehicle interior.
 
-### Industrial & Embodied AI（2）
+Sequence
+[0–2.5 seconds]
 
-- Robotic Arm Pick And Place Demo — MiniMax · 来源 `atlascloud`
-- Office Background Replacement For Robotic Demo — MiniMax · 来源 `atlascloud`
+Open on Image 4 with an extreme-wide aerial establishing shot of Outpost 07 at sunset. The industrial complex fills the right side of frame while an empty desert route curves through the rocky foreground.
 
-### Motion Graphics & VFX（4）
+The camera dives rapidly toward the road as a small black dune buggy bursts from beneath an elevated pipeline, throwing a long dust plume behind it.
 
-- Abstract Tech MG Brand Short For H3 — MiniMax · 来源 `atlascloud`
-- High-End Motion Graphics Brand Film — MiniMax · 来源 `atlascloud`
-- Chinese Dynamic Typography Experimental Video — MiniMax · 来源 `atlascloud`
-- Red And Cyan Closed Rectangles — MiniMax · 来源 `atlascloud`
+Keep the vehicle moving consistently from left to right toward the outpost. No direction reversal.
 
-### Multi-Asset Reference（3）
+Audio begins with dry desert wind, distant industrial machinery, a low cinematic pulse, and the buggy engine approaching rapidly.
 
-- Multi-Reference Shot Rhythm And Style — MiniMax · 来源 `atlascloud`
-- Real World With Minecraft-Style Elements — MiniMax · 来源 `atlascloud`
-- Coffee To Desert Seamless Transformation — MiniMax · 来源 `atlascloud`
+[2.5–5 seconds]
 
-### Precise Instruction Following（4）
+Cut at peak engine sound to Image 5.
 
-- High-Precision Instruction Following — MiniMax · 来源 `atlascloud`
-- High-Precision Instruction Following — MiniMax · 来源 `atlascloud`
-- Precise Instruction Following — MiniMax · 来源 `atlascloud`
-- Precise Instruction Following — MiniMax · 来源 `atlascloud`
+Tight frontal cockpit shot mounted just ahead of the driver. The vehicle shakes naturally over rough ground. Her hands hold the steering wheel firmly while she makes small, physically accurate corrections.
 
-### Product & E-commerce（2）
+Her amber goggles remain on top of her head. Loose strands of hair and fabric straps react to wind and vibration. Her eyes briefly check the left mirror, then return immediately to the road.
 
-- High-Fashion Eyewear Advert — MiniMax · 来源 `atlascloud`
-- Ergonomic Chair Product Showcase — MiniMax · 来源 `atlascloud`
+A red warning light reflects across her face as a targeting alarm begins.
 
-### Scene & VFX Editing（1）
+Do not make her turn the steering wheel excessively. Her body, wheel movement, and vehicle direction must remain mechanically connected.
 
-- Replace Green Screen With Fairy Tale Background — MiniMax · 来源 `atlascloud`
+[5–8 seconds]
 
-### Style Presets（2）
+Cut to a low front three-quarter tracking shot based on Image 3.
 
-- Style Presets — MiniMax · 来源 `atlascloud`
-- Evening Tram Hand-Drawn Light Animation — MiniMax · 来源 `atlascloud`
+Three pursuit drones descend behind the buggy in a triangular formation. Their rotors, stabilizers, and body movement respond realistically to speed and turbulence.
 
-### Twitter Community（127）
+The lead drone fires into the sand beside the buggy. The impact creates a narrow eruption of dirt, sparks, and fragmented rock rather than an oversized fireball.
 
-- [Rusted Padlock Panic And Repair](https://x.com/ManuAGI01/status/2088117397744226428) — ManuAGI 🤖 - ( ManuIn ) · 来源 `atlascloud`
-- [Times Square Transforms Into Impossible Architecture](https://x.com/EndFolding79421/status/2088114194352648696) — FoldingEnd A.I. · 来源 `atlascloud`
-- [Elderly Man In Darkness Lights Match](https://x.com/EndFolding79421/status/2088107607294685640) — FoldingEnd A.I. · 来源 `atlascloud`
-- [Woman On High-Speed Train First Frame](https://x.com/EndFolding79421/status/2088060516027785340) — FoldingEnd A.I. · 来源 `atlascloud`
-- [Cyberpunk Hologram Analysis Scene](https://x.com/EndFolding79421/status/2088312253288255649) — FoldingEnd A.I. · 来源 `atlascloud`
-- [Imax-Scale Uninterrupted Camera Flight](https://x.com/EndFolding79421/status/2088748418646659170) — FoldingEnd A.I. · 来源 `atlascloud`
-- [Rooftop After Rain Cool Tone Turn](https://x.com/SakiNoire/status/2088722061334315469) — Saki Noire · 来源 `atlascloud`
-- [Vending Machine Light In Alley](https://x.com/SakiNoire/status/2088719828253118512) — Saki Noire · 来源 `atlascloud`
+The racer steers sharply around the impact. The buggy’s front wheels turn first, the suspension compresses, the body leans, and the rear tires slide outward before regaining traction.
 
-### Visual Creative & Packaging（8）
+The camera tracks beside the vehicle without spinning or overtaking it.
 
-- Retro Anime-Style Crime Movie Title Sequence — MiniMax · 来源 `atlascloud`
+[8–11 seconds]
+Continue the same drift into a rear three-quarter shot.
 
-> 以上为案例速览（每类最多 8 条）。完整 **840** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。
+The buggy races toward a narrowing passage between a rock wall and the outer structures of Outpost 07. The racer pulls a mechanical handbrake lever for one brief moment, rotating the vehicle through the opening.
+
+One drone follows too closely and clips a rusted overhead pipe. Its wing breaks, sending the drone tumbling into the sand behind her.
+
+Show the collision in the background while keeping the buggy dominant and moving forward. No slow motion.
+
+Audio: tire scrape, suspension impact, metal tearing, drone rotors failing, engine rev rising.
+
+[11–13 seconds]
+
+Cut to a wheel-level macro shot.
+
+The right rear tire bites into loose sand. Stones fire backward while the suspension rebounds. The camera rises naturally along the buggy’s side and reveals the two remaining drones closing in.
+
+The racer presses a guarded switch beside the steering wheel.
+
+A compact rear-mounted electromagnetic pulse discharges as a restrained blue-white distortion wave, briefly disrupting the drones’ lights and stabilizers.
+
+No magical energy, lightning storm, or giant explosion.
+
+[13–15 seconds]
+Cut to a low frontal hero shot as the buggy clears the outpost gate at full speed.
+
+The two disabled drones fall into the dust behind it while the vehicle launches from a shallow ridge. Keep the jump low, heavy, and physically believable.
+
+During the brief airborne moment, cut to Image 1 for a tight close-up of the racer. Preserve her exact identity as warm firelight and cool dashboard light cross her face. Her expression remains controlled and determined.
+
+The buggy lands hard beyond the gate. The suspension compresses, the engine roars, and the vehicle continues directly into the desert.
+
+End with a sharp cut to black on the landing impact.
+
+Visual Direction
+Premium live-action science-fiction action trailer with realistic CGI integration, warm orange sunset light, restrained steel-blue technology accents, dusty atmosphere, hard surface detail, cinematic contrast, subtle film grain, realistic motion blur, and 24 FPS movement.
+
+Use wide shots to establish scale, cockpit close-ups for tension, low tracking shots for speed, and mechanical macro shots for physical detail.
+
+Keep the editing fast but readable. Every shot must begin from the physical state established by the previous shot.
+
+Audio Direction
+Native stereo sound with:
+Aggressive combustion engine
+Tire friction over sand and rock
+Suspension rattles and chassis vibration
+Drone rotors and targeting alarms
+Sand impacts, metal collisions, and falling debris
+Low percussion and rising electronic tension
+One heavy bass impact on the final landing
+
+Keep music underneath the vehicle and environmental sounds. No dialogue or voice-over.
+
+Restrictions
+No subtitles, titles, logos, watermarks, additional racers, pedestrians, creatures, motorcycles, futuristic city skyline, nighttime transition, costume changes, facial changes, vehicle redesign, additional wheels, floating vehicle parts, distorted hands, incorrect steering, reversed wheel rotation, teleportation, random explosions, oversized fireballs, weightless motion, impossible jumps, camera spins, circular camera moves, rapid zooms, fluid morphs, soft dissolves, or changes in travel direction.
+```
+
+</details>
+
+---
+
+**[ 2. Radio operator evacuation bridge ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsbopu4c000004kz93pxu3x6)** · 来源 `local`
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2082769960955498496/img/bc4LSx9Usd7HKCiT.jpg" width="240" alt="2. Radio operator evacuation bridge" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+FORMAT
+15 seconds | 16:9 | photoreal live-action war thriller
+Fictional Sahelian city at blue-hour dawn.
+Urgent, human, suspenseful, non-graphic.
+
+REFERENCE CONTROL
+Image 1 = locked AMINA identity and wardrobe.
+Preserve face, close-cropped hair, deep-brown skin, navy field jacket, silver earpiece, canvas satchel, analogue radio, boots and determined expression.
+
+Image 2 = locked environment.
+Preserve concrete bridge, dry riverbed, dense low-rise city, rooftop antennae, dusty atmosphere, cool-blue shadows and restrained amber dawn.
+
+No real countries, flags, organizations or landmarks.
+
+STORY
+Amina is the last radio operator keeping an evacuation bridge open. Communications fail during a distant attack. She must activate the backup relay and transmit clearance before automatic controls close the bridge.
+
+00–02s — CHANNEL OFFLINE
+Extreme close-up inside a dark concrete communications room.
+
+Amina grips the analogue radio as red emergency lights pulse. Dust trembles, cables quiver, broken static fills the room.
+
+Automated voice:
+“Emergency channel offline.”
+
+She looks up and immediately moves.
+
+02–04s — BRIDGE CLOSING
+Wide aerial-oblique rooftop view.
+
+Civilians cross the bridge through windblown dust.
+
+Checkpoint signal flickers green → red as shutdown begins.
+
+A distant shockwave moves through city haze. No visible casualties.
+
+04–06.5s — RUN
+Low handheld tracking behind Amina running through a damaged service corridor.
+
+Emergency lights flash, dust falls, cables briefly spark, boots hit wet concrete.
+
+She pushes through a heavy metal door into blowing dust.
+
+06.5–09s — FLASHBACK
+Two minutes earlier.
+
+Medium side-profile on rooftop.
+
+Amina sees the unstable bridge signal, manually rotates the antenna and connects her radio to backup power.
+
+Slow camera push. Wind moves her satchel strap as first amber sunlight reaches her jacket.
+
+09–12.5s — TRANSMISSION
+Rapid cross-cut montage:
+
+frequency dial locks →
+antenna aligns →
+bridge cables vibrate →
+red signal flashes →
+Amina speaks into radio:
+
+“Channel Seven, keep the bridge open.”
+
+Overhead shot: civilians continue crossing.
+
+Sharp hard cuts, brief black frames, natural motion blur.
+
+12.5–15s — SIGNAL RESTORED
+Sound suddenly drops.
+
+Amina listens on the rooftop.
+
+Clear radio tone.
+
+Checkpoint signal changes red → steady green.
+
+Evacuation continues.
+
+Amina exhales and watches the bridge as dawn reaches the city.
+
+Slow push toward her face.
+Cut to black.
+
+CAMERA
+Large-format live-action realism.
+Precise nonlinear cross-cutting.
+Handheld tracking, aerial-oblique coverage, restrained push-ins and close details.
+Natural motion blur, fine film grain, subtle gate weave.
+No impossible camera movement.
+
+ENVIRONMENT + PHYSICS
+Cool-blue shadows against muted amber sunrise.
+Deep blacks, dusty atmosphere, weathered concrete.
+
+Wind realistically affects dust, clothing, cables and antenna equipment.
+All movement and interactions remain physically believable.
+
+AUDIO
+Stereo radio static, electrical hum, wind, boots, antenna creaks, distant low artillery and helicopter rotors.
+
+Restrained suspenseful sub-bass builds through the montage.
+
+VISUAL 
+Photoreal cinematic war-thriller footage.
+Immense scale contrasted with one determined operator.
+Grounded, tense and human.
+
+No subtitles, text, logos, watermarks, political messaging, flags or military insignia.
+
+CONTINUITY
+Same Amina identity, wardrobe, radio and satchel throughout.
+Same bridge, city, atmosphere and dawn lighting.
+Maintain geographic and temporal continuity across all shots.
+```
+
+</details>
+
+---
+
+**[ 3. Sci-fi explorer approaches dark gateway mystery ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsboqcdg000m04kzf0k1l4oa)** · 来源 `local`
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2082782131005333504/img/VZRSpwGRCnPRgN7t.jpg" width="240" alt="3. Sci-fi explorer approaches dark gateway mystery" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Create a 15-second, 16:9 photoreal cinematic sci-fi mystery sequence with native stereo audio.
+
+Use Image 1 as the strict anchor reference for the explorer’s identity, face, short dark hair, charcoal hooded coat, black tactical clothing, boots, gateway design, wet obsidian landscape, jagged rock formations, lighting, materials, and cold blue/crimson color palette. Use Images 2–4 as sequential visual keyframes and preserve complete character, costume, environment, scale, and screen-direction continuity.
+
+[0–3 seconds] Begin with Image 2. Ultra-wide symmetrical establishing shot from behind the explorer. She walks slowly toward the colossal circular gateway, remaining very small against its immense scale. The camera performs a restrained forward dolly at ground level, following the crimson reflection across the wet surface. Her boots create small splashes. Mist drifts laterally around the distant rocks. The glowing ring pulses faintly, but its center remains completely black.
+
+[3–6 seconds] Cut on her next footstep to a low rear three-quarter tracking shot. Move beside her at walking speed while keeping the gateway fixed ahead. Her coat responds naturally to the wind. The crimson illumination travels across the wet fabric and reflective ground. Do not change her walking direction or position relative to the gateway.
+
+[6–9 seconds] Cut to Image 3. Tight three-quarter facial close-up. Slowly push toward her eyes as she stops walking and looks upward. Preserve her exact facial identity. Her expression shifts subtly from focused caution to disturbed recognition. Fine strands of hair move across her face. The gateway remains softly recognizable behind her. A dim crimson reflection appears in her eyes.
+
+[9–12 seconds] Cut to a close shot of her gloved hand rising cautiously into frame. Track forward with the hand as she approaches the threshold. The air near the black center distorts slightly, pulling mist and loose droplets toward it. Keep the effect restrained and physically coherent, with no lightning, explosions, or fantasy energy.
+
+[12–15 seconds] Transition into Image 4. Medium-wide side view near the gateway. She extends her hand toward the pitch-black center but stops just before contact. The crimson ring suddenly dims for half a second. All ambient wind and rain sound disappear. From inside the void, a quiet version of her own breathing answers one beat later. She freezes. End on a slow push toward the narrow space between her fingertips and the darkness, cutting to black before contact.
+
+Visual style: premium live-action science-fiction film, realistic skin and fabric, cold blue ambient light, restrained crimson rim light, deep blacks, wet reflections, fine atmospheric mist, subtle film grain, controlled contrast, 24 FPS, natural motion blur, cinematic depth of field.
+
+Audio: distant low-frequency gateway resonance, cold wind, light rain, boots splashing through shallow water, fabric movement, restrained breathing, and a deep sub-bass pulse that grows gradually. Remove all environmental sound during the final silence, leaving only the delayed breathing from inside the void.
+
+No dialogue, subtitles, title cards, logos, watermarks, extra characters, vehicles, weapons, creatures, lightning, explosions, camera spins, random zooms, rapid montage, costume changes, facial changes, distorted hands, warped gateway geometry, daylight, or bright saturated colors."
+```
+
+</details>
+
+---
+
+**[ 4. Storm-Lit Pirate Galleon Battle ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsbor4cq001p04kz8ghc6eah)** · 来源 `local`
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2083582601852334080/img/PnR3-B9hFjI4kErv.jpg" width="240" alt="4. Storm-Lit Pirate Galleon Battle" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Open ocean, storm-lit sky, two massive wooden galleons broadside to broadside, cannons blazing, sails torn and smoking.
+
+LOCATION: towering waves, rain-slicked decks, splintering wood, the ships as looming wooden fortresses dwarfing the men fighting on them. Grey-green storm light, cannon smoke rolling across the water like fog.
+
+ACTORS: two pirate crews — one crew in ragged dark coats and bandanas led by a scarred captain wielding a cutlass and flintlock; the other crew in stolen naval coats, more disciplined but outnumbered. Dozens of background fighters clashing across both decks.
+
+MOVEMENT: heavy, physical combat — swinging on rigging ropes across the gap between ships, cutlass clashes with real weight and follow-through, men thrown by cannon blasts, boots slipping on wet planks.
+
+INTERACTION: the two captains as the emotional throughline — circling each other through the chaos, their duel the spine of the sequence while the crews fight around them.
+
+CINEMATOGRAPHY (Kubrick-style): open with a long, wide, almost painterly establishing shot of the two ships closing in through the storm — hold it, let the dread build before the first cannon fires. Use symmetry in the initial approach (ships mirrored on either side of frame), then shatter that order completely once battle erupts. Favor a few extended tracking shots through the melee (a single unbroken move weaving across the deck) rather than only quick cuts, so the audience feels physically present in the chaos, punctuated by hard cuts at moments of violence.
+
+CUTS:
+
+1. Wide establishing shot: the two galleons converging through rain and swell, lightning flashing behind torn sails, ominous and silent but for wind and creaking timber. Hold long.
+
+2. Close-up: the pirate captain's face, rain streaming down a scarred cheek, eyes narrowing, hand tightening on his cutlass hilt.
+
+3. Wide shot: cannons fire in unison from both ships — deafening flash and smoke, the hulls shuddering, wood splintering on impact, rigging snapping and crashing to the deck.
+
+4. Grappling hooks fly across the gap, biting into the enemy ship's rail; ships lurch together with a groan of timber as the gap closes.
+
+5. Long tracking shot: pirates swing across on ropes into the fray, landing mid-swing into combat — camera follows one pirate's full arc from rail to rail without cutting, weapons clashing all around as he lands and immediately engages.
+
+6. Fast cuts through the melee: cutlass parries, a pistol shot at close range, a man thrown overboard by a cannon's recoil, barrels rolling loose across the tilting deck.
+
+7. Medium shot: the two captains spot each other across the chaos, a beat of stillness in the middle of battle, then they cut a path toward one another through the fighting.
+
+8. Close-up duel: blades clash in tight, brutal exchanges, rain and sweat, snarled dialogue, one captain slammed back against the mast.
+
+9. Wide shot: a mast cracks and begins to fall, crew scattering, fire catching on torn sailcloth, chaos peaking as both crews scramble.
+
+10. Final close combat: the rival captain disarmed, blade at his throat — beat of hesitation, thunder cracks, and the scene holds on the standoff rather than resolving cleanly, smoke and rain swirling around them both.
+
+Camera: mostly handheld-feel tracking shots through the melee for immersion, hard cuts on cannon fire and key hits, a still symmetrical wide shot to open
+```
+
+</details>
+
+---
+
+**[ 6. 1998 Seoul Hi8 Home Video ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsakc7l5000104jw52pg0x2c)** · 来源 `local`
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2082747028283719680/img/2ZOpzhqz3Lu8DZko.jpg" width="240" alt="6. 1998 Seoul Hi8 Home Video" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Create an authentic 15-second archival home video that appears to have been recorded in Seoul, South Korea, during the summer of 1998 using a consumer Hi8 or VHS-C camcorder. The camcorder is never visible. The audience only sees the footage captured through the camera, exactly as if watching a forgotten family videotape decades later. This is not a vlog, not a selfie, and not a cinematic film. The unseen camera operator casually documents an ordinary moment from everyday life.
+
+The footage should faithfully recreate genuine late-1990s analogue camcorder characteristics: soft 480i resolution, subtle VHS tape grain, faint interlacing, mild colour fading, occasional autofocus breathing, slight exposure shifts, gentle handheld shake, imperfect framing, tiny zoom corrections, realistic motion blur, analogue colour bleed, and faint tape hiss. No HDR, no digital sharpening, no beauty filters, no stabilisation, no cinematic lighting, no slow motion, and no modern camera effects.
+
+A light summer rain has just begun in a quiet Seoul neighborhood. A young Korean woman in her early twenties waits at a simple city bus stop beneath a clear plastic umbrella. She wears a pale blue oversized T-shirt tucked into relaxed-fit blue jeans, classic white sneakers, and carries a canvas shoulder bag, perfectly matching authentic Korean street fashion from 1998. Around her, commuters quietly wait while late-1990s Korean buses, sedans, and bicycles pass by on the wet street. Handwritten Hangul shop signs, overhead utility wires, convenience stores, and low-rise apartment buildings create an unmistakably authentic Seoul atmosphere.
+
+As the rain becomes slightly heavier, a small orange tabby cat runs from beneath a parked car toward the bus stop. The woman notices it, crouches down with a warm smile, and gently shelters the cat under her umbrella. The cat calmly sits beside her while several nearby commuters smile at the unexpected moment. A city bus approaches in the background, its headlights reflecting across the rain-soaked road. The woman looks toward the arriving bus, softly laughs, gives the cat one gentle pat, and steps aboard as the doors close. The camera remains outside, lingering for a few seconds on the rainy street as the bus slowly drives away before the recording ends abruptly, exactly as if someone simply pressed the stop button on the camcorder.
+
+Generation Requirements: Produce one continuous, uninterrupted 15-second recording with no cuts or transitions. Every detail must accurately recreate Seoul in 1998, including clothing, hairstyles, architecture, vehicles, signage, weather, and everyday behavior. Human movement must be completely natural with consistent facial identity, realistic anatomy, authentic hand movements, believable crowd interactions, and subtle environmental details such as rain, passing traffic, distant conversations, bus engine sounds, birds, and ambient city noise. Avoid AI artifacts, duplicated pedestrians, warped limbs, floating objects, unnatural expressions, perfect symmetry, or anything suggesting the footage was AI-generated. The finished result should be indistinguishable from genuine late-1990s home camcorder footage discovered in a family archive.
+```
+
+</details>
+
+---
+
+**[ 7. Live Concert Documentary Film ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsb1gbwu000g0akm8lbdc0cz)** · 来源 `local`
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2082561639182921728/img/4NWux38pSVfMz_F9.jpg" width="240" alt="7. Live Concert Documentary Film" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Style: Real Concert Documentary Film, handheld camera energy, practical stage lighting, gritty realism, shot on Sony A7S3, 35mm lens, high energy modern live concert performance. Duration: 15s. 
+
+[Global Subject & References]: Subject is a naturally confident, charismatic 25-year-old woman based on  as character and lighting reference. Her face, expression, and wavy dark brown hair are matched to image1 but her costume is updated to a black satin lace slip dress and a delicate gold necklace. She is performing a sold-out arena concert.
+
+ [00-01s] Shot 1: Tight close-up on her face mid-performance. Action: Eyes bright, a genuine laugh breaks through her lyric, dark hair catching the stage light. Camera: Handheld documentary camera, tight frame with natural focus and slight organic movement. Lighting: Saturated practical stage lighting from creating hair highlights. 
+
+[01-06s] Shot 2: Medium shot of her stepping forward. Action: She steps forward to the edge of the stage, singing into her microphone with playful, high-energy vibes. Her expression shifts as she frowns in playful, mock-sadness. Dialogue Cue: "Wait! Is this Minimax H3?" Action continued: She then smiles, laughs, and reaches her free hand toward the crowd, her fingers brushing toward raised hands and phones. The crowd sings "Minimax H3" back to her. Camera: Gentle handheld camera sway following her forward motion, natural focus pull. Lighting: Warm stage spotlights and natural lens flares in the background haze. 
+
+[06-09s] Shot 3: Wide shot from a low angle near the crowd barrier. Action: She is framed against stage haze and colorful spotlights, throwing her free arm out wide and laughing between lines. Her hair whips slightly as she turns. A keyboard player is visible in soft focus stage right (matching the placement in @ Image1), and a guitarist is visible stage left. Camera: Low-angle wide shot, realistic handheld camera shake from the pit, no gimbal smoothing. Lighting: Saturated purple and blue stage lights cutting through the atmosphere. 
+
+[10-15s] Shot 4 & Outro: Closer three-quarter shot. Action: She playfully points her microphone toward the crowd for a sing-along, grinning and scanning the audience with genuine warmth and connection. She has a visible sweat sheen and natural skin texture. For the final beat, she looks directly into the lens with a bright, genuine smile. Camera: Handheld camera with organic focus pulling and slight shake. Lighting: Practical stage lights highlighting her face and shoulders. 
+
+[Global Audio]: Live arena ambience, crowd roar, cheering, phone-camera flash pops, her voice carrying clearly over a live band mix of electric guitar, keys, drums, and bass, with natural live-mix dynamics and room reverb.
+```
+
+</details>
+
+---
+
+**[ 8. Blue-Haired Hero and Spirit Fox Escape ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsbopwe0000304kz29g713tb)** · 来源 `local`
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2083553589390442496/img/Q3x6wUfXau-Lxldr.jpg" width="240" alt="8. Blue-Haired Hero and Spirit Fox Escape" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Use the reference @ image for the exact character design, clothing, proportions, blue hair, pointed ears and glowing cyan spirit fox. Preserve the cinematic stylized 3D look, saturated teal jungle palette, soft volumetric light and detailed natural textures. No dialogue; environmental sound only.
+
+0–4 seconds: Begin close to the reference composition on the ancient stone bridge. The girl kneels beside the small glowing spirit fox as ripples begin moving backward across the stream below. She notices the unnatural movement and looks over her shoulder. A massive moss-covered stone serpent suddenly erupts from beneath the bridge, lifting one side of the platform. The stone tilts physically under her weight. She loses balance, catches herself with one hand and quickly pulls the spirit fox against her chest as cracks spread beneath her knees.
+
+4–10 seconds: The bridge collapses progressively behind her. She rises naturally from the crouch and sprints barefoot across the tilting stone slabs, carrying the fox securely with one arm. Each footfall dislodges moss and small fragments; broken slabs fall with believable weight and strike the water below, producing delayed splashes. The camera tracks closely beside her at waist height. The serpent sweeps its heavy stone tail across her path. She drops into a fast knee slide beneath it; her torn cloak and blue hair trail behind with clear inertia. Still moving forward, she catches a hanging vine with her free hand. Her momentum pulls the vine taut and swings her outward across the widening gap while the camera arcs alongside her.
+
+10–15 seconds: At the highest point of the swing, the vine begins tearing from the temple ceiling. She releases before it snaps, travels forward in a natural gravity-driven arc and lands hard on the opposite platform. She absorbs the impact through her feet and one hand, then rolls once across her shoulder while protecting the fox against her chest. The camera drops and rolls partially with her, then stabilizes behind her as she rises into a defensive crouch. The spirit fox leaps from her arms and lands in front of her, its cyan light intensifying as the serpent crashes into the broken bridge behind them, sending water, dust and stone fragments through the backlight.
+
+Maintain one continuous route and clear cause-and-effect motion. No teleporting, floating, sudden directional changes, extra characters, costume changes or transformation of the girl. Keep the fox small throughout; only its light becomes brighter in the final moment.
+```
+
+</details>
+
+---
+
+**[ 9. Camcorder Tent Cat Encounter ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsb47x3n000604l137t81j5m)** · 来源 `local`
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2082740658297810944/img/Qi0658uHNg0GFgoz.jpg" width="240" alt="9. Camcorder Tent Cat Encounter" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+POV from a static camcorder inside a pink outdoor camping tent during a foggy mountain night. VHS found-footage aesthetic, timestamp "MAY 27 2026 00:02:59", REC icon, subtle analog noise, authentic 2026 camping footage.
+
+A beautiful young Indonesian woman matching the reference face sleeps peacefully on her side inside a soft pink sleeping bag. Her face is clearly visible in the dim moonlight filtering through the tent fabric. She hugs a pink pillow, breathing naturally, completely unaware.
+
+The tent is almost fully zipped, leaving only a tiny 8 cm opening. Outside is a dark misty forest with faint moonlight and drifting fog.
+
+A black-and-white tuxedo cat matching the reference, with the distinctive large black patch on its nose, quietly peeks through the zipper. One paw slips inside. It gently nudges the zipper with its nose and slowly squeezes through the narrow opening with realistic cat flexibility.
+
+The cat lands silently, pauses, sniffs the sleeping bag, then suddenly gets the zoomies. It bounces around the tent with tiny bunny-like hops, spins in circles, pounces on the pillow, playfully bats the tent fabric, and races across the sleeping bag.
+
+The woman slowly opens one eye and whispers sleepily, "Hey... can you stay still?"
+
+The cat instantly freezes mid-hop, lowers its ears with a guilty look, and quietly stares at her.
+
+After a moment, it slowly walks closer, gently sniffs her face, softly boops her nose, sniffs her cheeks and forehead, then lets out one tiny meow.
+
+The woman smiles and whispers, "Good... now sleep."
+
+The cat circles twice beside her pillow, curls into a fluffy ball next to her head, rests one paw on her shoulder, begins softly purring, and peacefully falls asleep.
+
+She gently pets the cat once, smiles, closes her eyes, and falls asleep again.
+
+Outside, the foggy forest remains eerie and mysterious. Inside the pink tent, only soft purring, calm breathing, gentle wind, and distant night insects can be heard.
+
+The horror atmosphere transforms into a wholesome comedy ending. The terrifying "creature" outside was only a mischievous cat wanting to cuddle with its owner.
+
+Ultra-realistic IMAX quality, authentic VHS found-footage, cinematic moonlight, realistic camping physics, natural cat behavior, emotional horror-comedy ending, no monsters, no supernatural elements, 4K.
+```
+
+</details>
+
+---
+
+**[ 10. Mechanical bull charge The Beasts Are Coming ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsboq35m000a04kz87jjgp4t)** · 来源 `local`
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2083033181276827648/img/6mkJTPB3eXS15D0z.jpg" width="240" alt="10. Mechanical bull charge The Beasts Are Coming" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Use the uploaded mechanical bull image as the primary reference for the bull, and use Rahul’s image as the character reference for the rider. 
+
+Create a 15-second ultra-realistic cinematic fantasy-sci-fi sequence set in The Harvester universe. The setting is a foggy ruined industrial lane at dawn or overcast light, with drifting smoke, hanging wires, broken stone and metal structures, wet ground, ash in the air, and distant furnace glow. The giant mechanical bull is ancient, battle-scarred, and alive with furnace energy inside its cracked armor.
+
+0–3s — Hook: Start with Rahul stumbling backward into frame, breathing hard, turning to face danger in the smoke behind him. The giant mechanical bull stands in front of him like a wall, half-silhouetted in steam, protecting him.
+
+3–6s: Close on Rahul placing one hand on the bull’s armored side, steadying himself. He looks at it with trust, not fear. The bull turns its head slightly toward Rahul. Its eye glows brighter, and its internal furnace begins to pulse.
+
+6–9s: A loud metallic roar echoes from somewhere in the fog ahead. The bull reacts instantly — it lowers its head, paws the ground, steam blasts from its vents, gears lock into place, and sparks spit from its chest cavity. Rahul pulls himself up and mounts the bull in one fast motion.
+
+9–12s: The bull rears slightly, then slams down hard. Rahul leans forward, gripping tight. Through the smoke ahead, we briefly see threatening silhouettes moving toward them, just enough to imply incoming enemies.
+
+12–15s — Payoff: The bull explodes forward into a full charge with Rahul riding it, smashing through smoke and embers. End on a powerful low-angle tracking shot as both disappear into the haze, charging straight toward the unseen threat.
+
+Sound: deep metal groans, steam bursts, furnace rumble, distant enemy roar, hoof impact, sparks, low cinematic score.
+
+Cinematography / Color Brief
+
+Use the same signature look: desaturated steel blue, charcoal grey, mist white, weathered bronze, and restrained furnace orange accents. Soft overcast light, smoky atmosphere, wet surfaces, and strong depth. Cinematography should feel premium and mythic: low angles, slow dramatic push-ins, tactile detail, subtle shake, sharp realism, and heavy scale.
+```
+
+</details>
+
+---
+
+**[ 11. Nighttime Motorcycle Chase Synced to Music ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsbopx31000404kz3j8hb4z4)** · 来源 `local`
+
+<img src="https://pbs.twimg.com/amplify_video_thumb/2083282552979435521/img/RNngUIdefbIqxO3Q.jpg" width="240" alt="11. Nighttime Motorcycle Chase Synced to Music" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Use @ image1 as the opening frame and exact visual reference. Preserve the rider’s face, short curly hair, round glasses, black leather jacket, gloves, motorcycle, and realistic nighttime city environment throughout.
+
+Use @ audio1 as the soundtrack. Synchronize the motorcycle’s acceleration, camera movement, passing lights, and edits precisely to the music’s rhythm and rising intensity. No dialogue or additional music.
+
+0–3s: Begin in the frontal composition of @ image1. A stabilized tracking camera moves backward directly ahead of the motorcycle as the rider speeds through traffic. Her expression is alert and focused; wind moves her curls and jacket naturally.
+
+3–6s: On a strong musical beat, shift smoothly into a low front three-quarter tracking angle beside the front wheel. The motorcycle leans gently around a moving car without changing direction abruptly. Streetlights streak across the wet pavement.
+
+6–10s: Transition into a fast side-tracking shot. The rider accelerates through a narrow opening between two lanes while maintaining believable balance, speed, and forward momentum. Background traffic and illuminated buildings create controlled motion blur.
+
+10–13s: The camera arcs from her side toward the rear as she clears the traffic. Red emergency lights begin flashing across the surrounding buildings and reflect naturally in her glasses and leather jacket.
+
+13–15s: A fire truck crosses the intersection behind her as she races into an open stretch of road. Finish with the camera pulling wider and rising slightly, revealing the motorcycle speeding deeper into the city on the final musical accent.
+
+Cinematic live-action realism, physically accurate motorcycle movement, energetic but readable action, natural motion blur, shallow depth of field, cool blue-black city palette with warm streetlights and red emergency-light accents. Maintain one continuous direction of travel. No collisions, teleporting, sudden direction reversals, distorted hands, changing wardrobe, altered motorcycle design, facial drift, extra limbs, text, logos, or slow motion.
+```
+
+</details>
+
+---
 
 同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
 <!-- SYNC:END -->
