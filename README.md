@@ -17,11 +17,126 @@ alongside the clip it produced, with creator credit and a link to the original p
 
 
 <!-- SYNC:START -->
-## 自动同步案例库（多上游 GitHub 仓库）
+## 自动同步案例库（Awesome MiniMax H3 — merged upstream cases）
 
-> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。
 
-**当前合计 840 条案例**（2026-12-20 13:21 (UTC+8) 更新）
+**当前合计 840 条案例**（2026-12-20 13:21 (UTC+8) 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+
+### 📚 案例速览（打开即看）
+
+### AI Narrative（3）
+
+- Ancient Martial Arts Suspense In Snowy Bamboo Forest — MiniMax · 来源 `atlascloud`
+- Domestic Dispute Short Drama — MiniMax · 来源 `atlascloud`
+- Vampire Romance Short Drama Teaser — MiniMax · 来源 `atlascloud`
+
+### Animation & Stylized（6）
+
+- Claymation Fox's Heroic Leap — MiniMax · 来源 `atlascloud`
+- Fateful Xianxia Character Sequence — MiniMax · 来源 `atlascloud`
+- Otome Game Male Lead PV — MiniMax · 来源 `atlascloud`
+- First-Person FPS Gameplay Simulation — MiniMax · 来源 `atlascloud`
+- Otome Visual Novel Interface Transition — MiniMax · 来源 `atlascloud`
+- Ambiguous Date Scene In Red And Black — MiniMax · 来源 `atlascloud`
+
+### Audio & Dialogue Editing（1）
+
+- Dialogue And Voice Tone Modification — MiniMax · 来源 `atlascloud`
+
+### Baseline（271）
+
+- [1. Desert Buggy Combat Chase](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsboq2ab000904kzun2m0c72) — 来源 `local`
+- [2. Radio operator evacuation bridge](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsbopu4c000004kz93pxu3x6) — 来源 `local`
+- [3. Sci-fi explorer approaches dark gateway mystery](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsboqcdg000m04kzf0k1l4oa) — 来源 `local`
+- [4. Storm-Lit Pirate Galleon Battle](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsbor4cq001p04kz8ghc6eah) — 来源 `local`
+- [6. 1998 Seoul Hi8 Home Video](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsakc7l5000104jw52pg0x2c) — 来源 `local`
+- [7. Live Concert Documentary Film](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsb1gbwu000g0akm8lbdc0cz) — 来源 `local`
+- [8. Blue-Haired Hero and Spirit Fox Escape](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsbopwe0000304kz29g713tb) — 来源 `local`
+- [9. Camcorder Tent Cat Encounter](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsb47x3n000604l137t81j5m) — 来源 `local`
+
+### Brand Film & Cinematic（5）
+
+- Telescope Peek At MiniMax Fashion — MiniMax · 来源 `atlascloud`
+- Epic Sci-Fi Trailer Transitions — MiniMax · 来源 `atlascloud`
+- Cinematic Portal To The Stars — MiniMax · 来源 `atlascloud`
+- Desert Fashion Campaign With Retro Car — MiniMax · 来源 `atlascloud`
+- Night Fire Fashion Short With VHS Glitches — MiniMax · 来源 `atlascloud`
+
+### Character & Object Editing（2）
+
+- Add A Teammate In Uniform — MiniMax · 来源 `atlascloud`
+- Swap Child For Dog And Change Jacket — MiniMax · 来源 `atlascloud`
+
+### Character/Motion/Camera Reference（3）
+
+- Playful Kitchen Foam Fight — MiniMax · 来源 `atlascloud`
+- Character, Action, And Shot Reference — MiniMax · 来源 `atlascloud`
+- Capybara Suit Pyramid Sequence — MiniMax · 来源 `atlascloud`
+
+### Digital & Game Creative（5）
+
+- Cyberpunk Character UI Customization — MiniMax · 来源 `atlascloud`
+- Dynamic Product Landing Page Scrolling — MiniMax · 来源 `atlascloud`
+- Website UI Simulation With Car Light — MiniMax · 来源 `atlascloud`
+- 2D Hand-Drawn Dog Reaction Game — MiniMax · 来源 `atlascloud`
+- Digital Pet Compendium Interface Animation — MiniMax · 来源 `atlascloud`
+
+### Industrial & Embodied AI（2）
+
+- Robotic Arm Pick And Place Demo — MiniMax · 来源 `atlascloud`
+- Office Background Replacement For Robotic Demo — MiniMax · 来源 `atlascloud`
+
+### Motion Graphics & VFX（4）
+
+- Abstract Tech MG Brand Short For H3 — MiniMax · 来源 `atlascloud`
+- High-End Motion Graphics Brand Film — MiniMax · 来源 `atlascloud`
+- Chinese Dynamic Typography Experimental Video — MiniMax · 来源 `atlascloud`
+- Red And Cyan Closed Rectangles — MiniMax · 来源 `atlascloud`
+
+### Multi-Asset Reference（3）
+
+- Multi-Reference Shot Rhythm And Style — MiniMax · 来源 `atlascloud`
+- Real World With Minecraft-Style Elements — MiniMax · 来源 `atlascloud`
+- Coffee To Desert Seamless Transformation — MiniMax · 来源 `atlascloud`
+
+### Precise Instruction Following（4）
+
+- High-Precision Instruction Following — MiniMax · 来源 `atlascloud`
+- High-Precision Instruction Following — MiniMax · 来源 `atlascloud`
+- Precise Instruction Following — MiniMax · 来源 `atlascloud`
+- Precise Instruction Following — MiniMax · 来源 `atlascloud`
+
+### Product & E-commerce（2）
+
+- High-Fashion Eyewear Advert — MiniMax · 来源 `atlascloud`
+- Ergonomic Chair Product Showcase — MiniMax · 来源 `atlascloud`
+
+### Scene & VFX Editing（1）
+
+- Replace Green Screen With Fairy Tale Background — MiniMax · 来源 `atlascloud`
+
+### Style Presets（2）
+
+- Style Presets — MiniMax · 来源 `atlascloud`
+- Evening Tram Hand-Drawn Light Animation — MiniMax · 来源 `atlascloud`
+
+### Twitter Community（127）
+
+- [Rusted Padlock Panic And Repair](https://x.com/ManuAGI01/status/2088117397744226428) — ManuAGI 🤖 - ( ManuIn ) · 来源 `atlascloud`
+- [Times Square Transforms Into Impossible Architecture](https://x.com/EndFolding79421/status/2088114194352648696) — FoldingEnd A.I. · 来源 `atlascloud`
+- [Elderly Man In Darkness Lights Match](https://x.com/EndFolding79421/status/2088107607294685640) — FoldingEnd A.I. · 来源 `atlascloud`
+- [Woman On High-Speed Train First Frame](https://x.com/EndFolding79421/status/2088060516027785340) — FoldingEnd A.I. · 来源 `atlascloud`
+- [Cyberpunk Hologram Analysis Scene](https://x.com/EndFolding79421/status/2088312253288255649) — FoldingEnd A.I. · 来源 `atlascloud`
+- [Imax-Scale Uninterrupted Camera Flight](https://x.com/EndFolding79421/status/2088748418646659170) — FoldingEnd A.I. · 来源 `atlascloud`
+- [Rooftop After Rain Cool Tone Turn](https://x.com/SakiNoire/status/2088722061334315469) — Saki Noire · 来源 `atlascloud`
+- [Vending Machine Light In Alley](https://x.com/SakiNoire/status/2088719828253118512) — Saki Noire · 来源 `atlascloud`
+
+### Visual Creative & Packaging（8）
+
+- Retro Anime-Style Crime Movie Title Sequence — MiniMax · 来源 `atlascloud`
+
+> 以上为案例速览（每类最多 8 条）。完整 **840** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。
 
 同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
 <!-- SYNC:END -->
