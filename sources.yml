@@ -1,0 +1,43 @@
+# Source registry for awesome-minimax-h3-prompts
+# Public GitHub repos of MiniMax H3 / Hailuo 3 video prompts, merged daily by GitHub Actions.
+# Local baseline: prompts/GALLERY.md (274 cases, already in this repo).
+
+- id: local
+  repo: xianyu110/awesome-minimax-h3-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: local
+  note: This repo's own GALLERY.md baseline; no clone needed.
+
+- id: atlascloud
+  repo: AtlasCloudAI/awesome-minimax-h3-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: atlascloud
+  note: 180 structured prompts in data/prompts.json with author and source link.
+
+- id: beatapi
+  repo: BeatAPI/awesome-minimax-h3-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: beatapi
+  note: One JSON per prompt under prompts/, with source-verified X attribution.
+
+- id: zerolu
+  repo: ZeroLu/awesome-minimax-h3
+  branch: main
+  license: MIT
+  mode: full
+  parser: zerolu
+  note: data/community-x-minimax-h3-cases.json with localized prompt/title objects.
+
+- id: apimodels
+  repo: apimodels/stunning-minimax-h3-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: apimodels
+  note: prompts/<category>/<slug>.md files with prompt text and attribution.

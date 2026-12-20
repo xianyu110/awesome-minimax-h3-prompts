@@ -1,2 +1,4 @@
-.DS_Store
-node_modules/
+.cache/
+.sync-summary
+__pycache__/
+*.pyc

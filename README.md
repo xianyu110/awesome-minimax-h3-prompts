@@ -15,6 +15,16 @@ alongside the clip it produced, with creator credit and a link to the original p
 
 ---
 
+
+<!-- SYNC:START -->
+## 自动同步案例库（多上游 GitHub 仓库）
+
+> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+
+**当前合计 840 条案例**（2026-12-20 13:20 (UTC+8) 更新）
+
+同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
+<!-- SYNC:END -->
 ## What MiniMax H3 does
 
 Released 31 July 2026. Native **2560×1440 at 24fps**, 4–15 second clips, with **audio
