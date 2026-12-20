@@ -21,7 +21,7 @@ alongside the clip it produced, with creator credit and a link to the original p
 
 > 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
 
-**当前合计 840 条案例**（2026-12-20 13:20 (UTC+8) 更新）
+**当前合计 840 条案例**（2026-12-20 13:21 (UTC+8) 更新）
 
 同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
 <!-- SYNC:END -->
