@@ -3,6 +3,10 @@
 <p align="center"><a href="https://linux.do" alt="LINUX DO"><img src="https://img.shields.io/badge/LINUX-DO-FFB003.svg?logo=data:image/svg%2bxml;base64,DQo8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiPjxwYXRoIGQ9Ik00Ni44Mi0uMDU1aDYuMjVxMjMuOTY5IDIuMDYyIDM4IDIxLjQyNmM1LjI1OCA3LjY3NiA4LjIxNSAxNi4xNTYgOC44NzUgMjUuNDV2Ni4yNXEtMi4wNjQgMjMuOTY4LTIxLjQzIDM4LTExLjUxMiA3Ljg4NS0yNS40NDUgOC44NzRoLTYuMjVxLTIzLjk3LTIuMDY0LTM4LjAwNC0yMS40M1EuOTcxIDY3LjA1Ni0uMDU0IDUzLjE4di02LjQ3M0MxLjM2MiAzMC43ODEgOC41MDMgMTguMTQ4IDIxLjM3IDguODE3IDI5LjA0NyAzLjU2MiAzNy41MjcuNjA0IDQ2LjgyMS0uMDU2IiBzdHlsZT0ic3Ryb2tlOm5vbmU7ZmlsbC1ydWxlOmV2ZW5vZGQ7ZmlsbDojZWNlY2VjO2ZpbGwtb3BhY2l0eToxIi8+PHBhdGggZD0iTTQ3LjI2NiAyLjk1N3EyMi41My0uNjUgMzcuNzc3IDE1LjczOGE0OS43IDQ5LjcgMCAwIDEgNi44NjcgMTAuMTU3cS00MS45NjQuMjIyLTgzLjkzIDAgOS43NS0xOC42MTYgMzAuMDI0LTI0LjM4N2E2MSA2MSAwIDAgMSA5LjI2Mi0xLjUwOCIgc3R5bGU9InN0cm9rZTpub25lO2ZpbGwtcnVsZTpldmVub2RkO2ZpbGw6IzE5MTkxOTtmaWxsLW9wYWNpdHk6MSIvPjxwYXRoIGQ9Ik03Ljk4IDcwLjkyNmMyNy45NzctLjAzNSA1NS45NTQgMCA4My45My4xMTNRODMuNDI2IDg3LjQ3MyA2Ni4xMyA5NC4wODZxLTE4LjgxIDYuNTQ0LTM2LjgzMi0xLjg5OC0xNC4yMDMtNy4wOS0yMS4zMTctMjEuMjYyIiBzdHlsZT0ic3Ryb2tlOm5vbmU7ZmlsbC1ydWxlOmV2ZW5vZGQ7ZmlsbDojZjlhZjAwO2ZpbGwtb3BhY2l0eToxIi8+PC9zdmc+" alt="LINUX DO Community" height="22" /></a></p>
 
 
+<!-- SEO:NORCANVAS:START -->
+> 👉 **在线浏览 / 试用全部提示词**：[Nor Canvas 提示词库](https://norcanvas.com/prompts) —— 按模型筛选、一键复制、直接生成。
+<!-- SEO:NORCANVAS:END -->
+
 [TryMiniMax](https://tryminimax.asia/)
 
 A curated collection of **MiniMax H3** (Hailuo 3.0) video prompts. Each prompt is shown
@@ -30,7 +34,7 @@ alongside the clip it produced, with creator credit and a link to the original p
 
 ### Baseline（271）
 
-**[ 1. Desert Buggy Combat Chase ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsboq2ab000904kzun2m0c72)** · 来源 `local`
+**[ 1. Desert Buggy Combat Chase ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsboq2ab000904kzun2m0c72)**
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2083039329493135360/img/G2Jr6XxTw8dP-SZ3.jpg" width="240" alt="1. Desert Buggy Combat Chase" />
 
@@ -145,7 +149,7 @@ No subtitles, titles, logos, watermarks, additional racers, pedestrians, creatur
 
 ---
 
-**[ 2. Radio operator evacuation bridge ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsbopu4c000004kz93pxu3x6)** · 来源 `local`
+**[ 2. Radio operator evacuation bridge ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsbopu4c000004kz93pxu3x6)**
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2082769960955498496/img/bc4LSx9Usd7HKCiT.jpg" width="240" alt="2. Radio operator evacuation bridge" />
 
@@ -271,7 +275,7 @@ Maintain geographic and temporal continuity across all shots.
 
 ---
 
-**[ 3. Sci-fi explorer approaches dark gateway mystery ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsboqcdg000m04kzf0k1l4oa)** · 来源 `local`
+**[ 3. Sci-fi explorer approaches dark gateway mystery ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsboqcdg000m04kzf0k1l4oa)**
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2082782131005333504/img/VZRSpwGRCnPRgN7t.jpg" width="240" alt="3. Sci-fi explorer approaches dark gateway mystery" />
 
@@ -303,7 +307,7 @@ No dialogue, subtitles, title cards, logos, watermarks, extra characters, vehicl
 
 ---
 
-**[ 4. Storm-Lit Pirate Galleon Battle ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsbor4cq001p04kz8ghc6eah)** · 来源 `local`
+**[ 4. Storm-Lit Pirate Galleon Battle ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsbor4cq001p04kz8ghc6eah)**
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2083582601852334080/img/PnR3-B9hFjI4kErv.jpg" width="240" alt="4. Storm-Lit Pirate Galleon Battle" />
 
@@ -351,7 +355,7 @@ Camera: mostly handheld-feel tracking shots through the melee for immersion, har
 
 ---
 
-**[ 6. 1998 Seoul Hi8 Home Video ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsakc7l5000104jw52pg0x2c)** · 来源 `local`
+**[ 6. 1998 Seoul Hi8 Home Video ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsakc7l5000104jw52pg0x2c)**
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2082747028283719680/img/2ZOpzhqz3Lu8DZko.jpg" width="240" alt="6. 1998 Seoul Hi8 Home Video" />
 
@@ -373,7 +377,7 @@ Generation Requirements: Produce one continuous, uninterrupted 15-second recordi
 
 ---
 
-**[ 7. Live Concert Documentary Film ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsb1gbwu000g0akm8lbdc0cz)** · 来源 `local`
+**[ 7. Live Concert Documentary Film ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsb1gbwu000g0akm8lbdc0cz)**
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2082561639182921728/img/4NWux38pSVfMz_F9.jpg" width="240" alt="7. Live Concert Documentary Film" />
 
@@ -399,7 +403,7 @@ Style: Real Concert Documentary Film, handheld camera energy, practical stage li
 
 ---
 
-**[ 8. Blue-Haired Hero and Spirit Fox Escape ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsbopwe0000304kz29g713tb)** · 来源 `local`
+**[ 8. Blue-Haired Hero and Spirit Fox Escape ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsbopwe0000304kz29g713tb)**
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2083553589390442496/img/Q3x6wUfXau-Lxldr.jpg" width="240" alt="8. Blue-Haired Hero and Spirit Fox Escape" />
 
@@ -421,7 +425,7 @@ Maintain one continuous route and clear cause-and-effect motion. No teleporting,
 
 ---
 
-**[ 9. Camcorder Tent Cat Encounter ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsb47x3n000604l137t81j5m)** · 来源 `local`
+**[ 9. Camcorder Tent Cat Encounter ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsb47x3n000604l137t81j5m)**
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2082740658297810944/img/Qi0658uHNg0GFgoz.jpg" width="240" alt="9. Camcorder Tent Cat Encounter" />
 
@@ -461,7 +465,7 @@ Ultra-realistic IMAX quality, authentic VHS found-footage, cinematic moonlight, 
 
 ---
 
-**[ 10. Mechanical bull charge The Beasts Are Coming ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsboq35m000a04kz87jjgp4t)** · 来源 `local`
+**[ 10. Mechanical bull charge The Beasts Are Coming ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsboq35m000a04kz87jjgp4t)**
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2083033181276827648/img/6mkJTPB3eXS15D0z.jpg" width="240" alt="10. Mechanical bull charge The Beasts Are Coming" />
 
@@ -493,7 +497,7 @@ Use the same signature look: desaturated steel blue, charcoal grey, mist white, 
 
 ---
 
-**[ 11. Nighttime Motorcycle Chase Synced to Music ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsbopx31000404kz3j8hb4z4)** · 来源 `local`
+**[ 11. Nighttime Motorcycle Chase Synced to Music ](https://tryminimax.asia/minimax-h3-prompts#prompt-cmsbopx31000404kz3j8hb4z4)**
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2083282552979435521/img/RNngUIdefbIqxO3Q.jpg" width="240" alt="11. Nighttime Motorcycle Chase Synced to Music" />
 
