@@ -1,0 +1,15 @@
+# Awesome MiniMax H3 Prompts
+
+> Curated MiniMax H3 video prompts with examples and source credits. Try prompts online on Nor Canvas: https://norcanvas.com/prompts
+
+## Key facts
+
+- Repository: https://github.com/xianyu110/awesome-minimax-h3-prompts
+- Online prompt library: https://norcanvas.com/prompts (clean link, no tracking params)
+- This repo is the open-source curation layer; Nor Canvas is the visual try-it layer.
+
+## Data
+
+- README.md: curated cases and links
+- SYNCED_CASES.md: full case index
+- data/: structured case database
